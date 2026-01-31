@@ -19,7 +19,7 @@ CAR_PLATE_MODEL_PATH = r"./models/weights/best.pt"
 CHAR_MODEL_PATH      = r"./models/weights/best_char.pt"
 
 # Default test video
-VIDEO_SOURCE = r"./testvideos/ParkingCarVid.mp4"
+VIDEO_SOURCE = r"./testvideos/example_input.mp4"
 
 # Output folder
 OUTPUT_DIR = "output"
