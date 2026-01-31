@@ -1,0 +1,15 @@
+{
+    "source": {
+        "type": "video",
+        "path": "./testvideos/ParkingCarVid.mp4",
+        "_comment1type": "ip",
+        "_comment2url": ""
+        
+    },
+    "ui": {
+        "show_window": true
+    },
+    "video": {
+        "save_annotated": false
+    }
+}

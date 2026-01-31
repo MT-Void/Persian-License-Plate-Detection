@@ -1,0 +1,43 @@
+# =========================
+# Python / environment
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+.vscode/
+
+# =========================
+# Logs
+# =========================
+logs/
+
+# =========================
+# Models / weights
+# =========================
+models/
+*.pt
+*.onnx
+*.engine
+
+# =========================
+# Outputs (ignore by default)
+# =========================
+output/*
+!output/.keep
+!output/example_output.mp4
+
+# =========================
+# Test videos (ignore by default)
+# =========================
+testvideos/*
+!testvideos/.keep
+!testvideos/example_input.mp4
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
